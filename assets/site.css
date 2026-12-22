@@ -131,3 +131,21 @@ footer p{margin:2px 0}
   .wrap{padding:0}
 }
 .crumbs .sep{color:#5d7090}
+
+.products{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:34px}.products .pcard{flex:1 1 240px}
+.pcard{display:block;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:0 10px 30px rgba(14,26,51,.08)}
+.pcard .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pcard .pic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--orange-d);display:flex;align-items:center;justify-content:center}
+.pcard .tag{font:700 14px Tajawal,sans-serif;color:var(--ink2);background:var(--soft);border-radius:999px;padding:4px 12px}
+.pcard .tag.soon{color:var(--orange-d);background:var(--tint)}
+.pcard h3{font:800 22px/1.45 Tajawal,sans-serif;margin:14px 0 8px}
+.pcard p{margin:0;color:var(--ink2);font-size:15px;line-height:1.7}
+.pcard .links{margin-top:16px}
+.pcard .btn{display:inline-block;height:40px;line-height:40px;font-size:15px;padding:0 16px;margin:0 0 8px 6px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--orange);background:transparent}
+.btn.off{color:var(--ink2);cursor:default}.btn.off:hover{border-color:var(--line)}
+.sec-lead{color:var(--ink2);margin:-10px 0 18px;font-size:16px}
+.embed{padding:12px}.embed iframe{display:block;border-radius:12px}
+#booklets,#long{scroll-margin-top:16px;margin-top:10px}
+#long{margin-top:40px}
